@@ -1,0 +1,27 @@
+{
+  "source_url": "https://bassos.navotpala.tech/",
+  "scrape_job": "852b8d6c7dd8af45",
+  "created": 1797072610.118281,
+  "pages": [
+    {
+      "route": "/",
+      "file": "src/pages/Home/index.jsx",
+      "component": "Home"
+    },
+    {
+      "route": "/addons",
+      "file": "src/pages/AddonsPage/index.jsx",
+      "component": "AddonsPage"
+    },
+    {
+      "route": "/licensing",
+      "file": "src/pages/LicensingPage/index.jsx",
+      "component": "LicensingPage"
+    },
+    {
+      "route": "/support",
+      "file": "src/pages/SupportPage/index.jsx",
+      "component": "SupportPage"
+    }
+  ]
+}

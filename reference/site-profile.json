@@ -1,0 +1,500 @@
+{
+  "source_url": "https://bassos.navotpala.tech/",
+  "job_id": "852b8d6c7dd8af45",
+  "brand": "Bass OS Logo",
+  "title": "Bass OS - Android x86_64, Raspberry Pi & VirtIO Kiosk OS",
+  "description": "Bass OS is a product-focused Android OS for x86_64 PCs, Raspberry Pi 4/5, VirtIO VMs, and Linux via Waydroid/Submix-built for kiosks, POS, digital signage, tablets, and custom hardware.",
+  "language": "en",
+  "palette": {
+    "background": "#000000",
+    "text": "#ffffff",
+    "accent": "#3b82f6",
+    "top_colors": [
+      "#000000",
+      "#111827",
+      "#374151",
+      "#3b82f6",
+      "#06b6d4",
+      "#1f2937",
+      "#ffffff",
+      "#2563eb",
+      "#22c55e",
+      "#a855f7"
+    ],
+    "css_variables": {
+      "--tw-ring-offset-color": "#ffffff",
+      "--tw-ring-color": "#3b82f6",
+      "--tw-ring-offset-shadow": "#000000",
+      "--tw-ring-shadow": "#000000",
+      "--tw-shadow": "#000000",
+      "--tw-shadow-colored": "#000000",
+      "--tw-gradient-from": "#3b82f6",
+      "--tw-gradient-stops": "#3b82f6",
+      "--tw-gradient-to": "#3b82f6"
+    },
+    "scheme": "dark"
+  },
+  "fonts": {
+    "families": [
+      "SFMono-Regular",
+      "Menlo",
+      "Monaco",
+      "Consolas"
+    ],
+    "links": []
+  },
+  "navigation": [
+    {
+      "label": "Bass OS",
+      "to": "/"
+    },
+    {
+      "label": "Features",
+      "to": "/"
+    },
+    {
+      "label": "Support",
+      "to": "/support"
+    },
+    {
+      "label": "Addons",
+      "to": "/addons"
+    },
+    {
+      "label": "Licensing",
+      "to": "/licensing"
+    },
+    {
+      "label": "Contact",
+      "to": "/support"
+    },
+    {
+      "label": "My Downloads",
+      "to": "/login"
+    },
+    {
+      "label": "Downloads",
+      "to": "/"
+    }
+  ],
+  "logo": {
+    "alt": "Bass OS Logo",
+    "src": "/bass-logo.svg"
+  },
+  "hero": {
+    "headline": "Bass OS",
+    "sub": "Android-Based Modular Operating System for x86-64 & ARM",
+    "cta": [
+      "More Info",
+      "Get Started Today"
+    ]
+  },
+  "sections": [
+    {
+      "tag": "section",
+      "class": "jsx-aa37e53895ee74c9 relative py-24 px-4 text-center overflo",
+      "heading": "Bass OS",
+      "text": "A product from Navotpala Tech",
+      "buttons": [],
+      "images": 1,
+      "svgs": 7,
+      "forms": 0,
+      "items": 0,
+      "kind": "hero"
+    },
+    {
+      "tag": "section",
+      "class": "py-16 px-4 bg-gray-800",
+      "heading": "Bass OS Use Cases",
+      "text": "Bass OS powers devices across industries:",
+      "buttons": [],
+      "images": 0,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "py-16 px-4 bg-gray-900",
+      "heading": "Supporting the Open Source Community",
+      "text": "At Navotpala Tech, we believe in giving back to the open-source community that makes our work possible. Here's how we actively sup",
+      "buttons": [],
+      "images": 0,
+      "svgs": 6,
+      "forms": 0,
+      "items": 18,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "py-16 px-4",
+      "heading": "Features",
+      "text": "We created Bass OS to allow a variety of features to be included and configuration options to be tuned out-of-the-box, letting one",
+      "buttons": [],
+      "images": 0,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "features"
+    },
+    {
+      "tag": "section",
+      "class": "py-16 px-4 bg-gray-800",
+      "heading": "Licensing & Distribution",
+      "text": "Bass OS offers flexible licensing options to meet your project needs. From free demo builds for evaluation to full commercial lice",
+      "buttons": [],
+      "images": 0,
+      "svgs": 8,
+      "forms": 0,
+      "items": 7,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "py-8 px-4",
+      "heading": "Downloads",
+      "text": "Enter your email to download the latest Bass OS releases and tools. We'll send you the download links and keep you updated on new ",
+      "buttons": [],
+      "images": 0,
+      "svgs": 2,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "py-16 px-4 bg-gray-800",
+      "heading": "Ready to Get Started?",
+      "text": "Join thousands of developers and businesses who trust Bass OS for their projects. Download now and experience the power of a truly",
+      "buttons": [],
+      "images": 0,
+      "svgs": 0,
+      "forms": 0,
+      "items": 0,
+      "kind": "section"
+    },
+    {
+      "tag": "section",
+      "class": "py-16 px-4 bg-cyan-500",
+      "heading": "Get in Touch",
+      "text": "Have questions about Bass OS? Need custom solutions for your business? We'd love to hear from you.",
+      "buttons": [],
+      "images": 0,
+      "svgs": 1,
+      "forms": 1,
+      "items": 0,
+      "kind": "contact"
+    }
+  ],
+  "footer": {
+    "text": "Main Features Downloads Contact Builds OS Addons Bass OS Bass (Bass OS / Bass Toolkit and the Bass Toolkit Addons listed on this site) are all products of Navotpala Tech. Follow us © Copyright 2025 Navotpala Tech - All r",
+    "links": [
+      {
+        "label": "Features",
+        "to": "/#features"
+      },
+      {
+        "label": "Downloads",
+        "to": "/#downloads"
+      },
+      {
+        "label": "Contact",
+        "to": "/support#contact"
+      },
+      {
+        "label": "OS",
+        "to": "/#downloads"
+      },
+      {
+        "label": "Addons",
+        "to": "/addons"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "route": "/",
+      "title": "Bass OS - Android x86_64, Raspberry Pi & VirtIO Kiosk OS",
+      "type": "home",
+      "words": 903
+    },
+    {
+      "route": "/support",
+      "title": "Support | Bass OS",
+      "type": "page",
+      "words": 904
+    },
+    {
+      "route": "/licensing",
+      "title": "Licensing | Bass OS",
+      "type": "page",
+      "words": 1334
+    },
+    {
+      "route": "/addons",
+      "title": "Add-ons & Extensions | Bass OS",
+      "type": "page",
+      "words": 3461
+    },
+    {
+      "route": "/support",
+      "title": "Support | Bass OS",
+      "type": "page",
+      "words": 904
+    },
+    {
+      "route": "/support",
+      "title": "Support | Bass OS",
+      "type": "page",
+      "words": 904
+    }
+  ],
+  "images": [
+    {
+      "file": "bass-logo.svg",
+      "kind": "image",
+      "local": "/site-assets/5eebbe1223d3cdc0742c.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "favicon.ico",
+      "kind": "icon",
+      "local": "/site-assets/9344e589e0ebfb620f0d.ico",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-de31d9328fbf.svg",
+      "kind": "icon",
+      "local": "/site-assets/de31d9328fbfa5b06cf9.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-ab140b695aed.svg",
+      "kind": "icon",
+      "local": "/site-assets/ab140b695aed2a3ca95f.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-ef0d84c301ae.svg",
+      "kind": "icon",
+      "local": "/site-assets/ef0d84c301aeb80cfce3.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-0d80bf8cb758.svg",
+      "kind": "icon",
+      "local": "/site-assets/0d80bf8cb758b4f6928a.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-b2f96e76a017.svg",
+      "kind": "icon",
+      "local": "/site-assets/b2f96e76a017c6a97b39.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-60d30cd61604.svg",
+      "kind": "icon",
+      "local": "/site-assets/60d30cd61604e0234de1.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-42440b6dbc14.svg",
+      "kind": "icon",
+      "local": "/site-assets/42440b6dbc14c69e1b59.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-267a26bc55ff.svg",
+      "kind": "icon",
+      "local": "/site-assets/267a26bc55ffe0257f7f.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-2eaf7d68526e.svg",
+      "kind": "icon",
+      "local": "/site-assets/2eaf7d68526e39caa484.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-d2ad6c886f57.svg",
+      "kind": "icon",
+      "local": "/site-assets/d2ad6c886f5745c4995e.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-849d5e9d5fb0.svg",
+      "kind": "icon",
+      "local": "/site-assets/849d5e9d5fb00771e5f5.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-3c05bae9ff26.svg",
+      "kind": "icon",
+      "local": "/site-assets/3c05bae9ff26484b2fbe.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-0dfb5ebf21f3.svg",
+      "kind": "icon",
+      "local": "/site-assets/0dfb5ebf21f38b2b6f9c.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-cb376bd17d3f.svg",
+      "kind": "icon",
+      "local": "/site-assets/cb376bd17d3fb3749016.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-31578dcdabb2.svg",
+      "kind": "icon",
+      "local": "/site-assets/31578dcdabb2af406ba6.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-6b7d92a61651.svg",
+      "kind": "icon",
+      "local": "/site-assets/6b7d92a616517451f570.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-a3571f216da3.svg",
+      "kind": "icon",
+      "local": "/site-assets/a3571f216da329413bdd.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-0daf09a67b26.svg",
+      "kind": "icon",
+      "local": "/site-assets/0daf09a67b26d5cc309f.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-599a845908c1.svg",
+      "kind": "icon",
+      "local": "/site-assets/599a845908c1b0e7b793.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-7729acff1e20.svg",
+      "kind": "icon",
+      "local": "/site-assets/7729acff1e206b7548a8.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-ab1dfd6aa848.svg",
+      "kind": "icon",
+      "local": "/site-assets/ab1dfd6aa8487d73c448.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-19672f1759eb.svg",
+      "kind": "icon",
+      "local": "/site-assets/19672f1759eb13fd381d.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-f0352072303e.svg",
+      "kind": "icon",
+      "local": "/site-assets/f0352072303e8c300733.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-f4d80cdaa670.svg",
+      "kind": "icon",
+      "local": "/site-assets/f4d80cdaa6706848d4ad.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-fbd4dc876379.svg",
+      "kind": "icon",
+      "local": "/site-assets/fbd4dc8763793b460c6f.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-c82fd9d00743.svg",
+      "kind": "icon",
+      "local": "/site-assets/c82fd9d0074386338371.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-d3c4569200dd.svg",
+      "kind": "icon",
+      "local": "/site-assets/d3c4569200ddc0f693b3.svg",
+      "w": null,
+      "h": null
+    },
+    {
+      "file": "inline-svg-05eacf6b16ba.svg",
+      "kind": "icon",
+      "local": "/site-assets/05eacf6b16ba3459ac8c.svg",
+      "w": null,
+      "h": null
+    }
+  ],
+  "forms": [
+    {
+      "page": "/",
+      "method": "get",
+      "fields": "[{'tag': 'input', 'type': 'email', 'name': 'email', 'id': 'email', 'label': 'Email Address *', 'placeholder': 'your.email@example.com', 'required': True, 'disab"
+    },
+    {
+      "page": "/",
+      "method": null,
+      "fields": "[{'tag': 'button', 'type': 'submit', 'name': None, 'id': None, 'label': 'Toggle mobile menu', 'placeholder': None, 'required': False, 'disabled': False, 'dom_pa"
+    },
+    {
+      "page": "/support",
+      "method": null,
+      "fields": "[{'tag': 'button', 'type': 'submit', 'name': None, 'id': None, 'label': 'Toggle mobile menu', 'placeholder': None, 'required': False, 'disabled': False, 'dom_pa"
+    },
+    {
+      "page": "/licensing",
+      "method": "get",
+      "fields": "[{'tag': 'input', 'type': 'email', 'name': None, 'id': None, 'label': '', 'placeholder': 'your.email@company.com', 'required': True, 'disabled': False, 'dom_pat"
+    }
+  ],
+  "inline_svg_icons": 31,
+  "replica": {
+    "pages": [
+      "/",
+      "/support",
+      "/licensing",
+      "/addons"
+    ],
+    "shared_components": [
+      "BgGray800Footer",
+      "StickyNav"
+    ]
+  }
+}

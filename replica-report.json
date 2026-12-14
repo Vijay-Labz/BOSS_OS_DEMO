@@ -1,0 +1,80 @@
+{
+ "job_id": "852b8d6c7dd8af45",
+ "pages": [
+  {
+   "route": "/",
+   "url": "https://bassos.navotpala.tech/",
+   "page_id": 13,
+   "component": "Home",
+   "file": "src/pages/Home/index.jsx"
+  },
+  {
+   "route": "/support",
+   "url": "https://bassos.navotpala.tech/support",
+   "page_id": 14,
+   "component": "SupportPage",
+   "file": "src/pages/SupportPage/index.jsx"
+  },
+  {
+   "route": "/licensing",
+   "url": "https://bassos.navotpala.tech/licensing",
+   "page_id": 15,
+   "component": "LicensingPage",
+   "file": "src/pages/LicensingPage/index.jsx"
+  },
+  {
+   "route": "/addons",
+   "url": "https://bassos.navotpala.tech/addons",
+   "page_id": 16,
+   "component": "AddonsPage",
+   "file": "src/pages/AddonsPage/index.jsx"
+  }
+ ],
+ "aliases": {
+  "/support?expanded=true&section=schedule": "/support",
+  "/support?addon=Bass+Customization+Service&expanded=true&section=contact": "/support"
+ },
+ "skipped": [],
+ "shared_components": [
+  "BgGray800Footer",
+  "StickyNav"
+ ],
+ "repeated_components": 32,
+ "local_assets": 1,
+ "stylesheets": 2,
+ "remote_resources": [],
+ "links_to_uncrawled_pages": [
+  "http://www.youtube.com/@NavotpalaTech",
+  "https://bassos.navotpala.tech/cdn-cgi/l/email-protection",
+  "https://bassos.navotpala.tech/login",
+  "https://docs.blisscolabs.dev/",
+  "https://docs.blisscolabs.dev/legal/privacy_policy_for_bass_os_website/",
+  "https://docs.blisscolabs.dev/setup_and_configuration/license-activation/",
+  "https://github.com/Bliss-Bass",
+  "https://github.com/Bliss-Bass/Bass-ARM",
+  "https://github.com/Bliss-Bass/bass-os",
+  "https://github.com/BlissOS",
+  "https://github.com/BlissROMs",
+  "https://github.com/BlissRoms",
+  "https://github.com/BlissRoms-x86",
+  "https://github.com/BlissRoms-x86/manifest/blob/arcadia-x86/License",
+  "https://github.com/BlissRoms-x86/oss-licenses",
+  "https://github.com/BlissRoms/platform_manifest/blob/typhoon/LICENSE",
+  "https://github.com/android-generic",
+  "https://github.com/android-generic/vendor_ag/blob/unified/LICENSE.md",
+  "https://github.com/boringdroid/boringdroid/blob/master/LICENSE",
+  "https://github.com/waydroid/docs/blob/master/licensing/licensing.md",
+  "https://source.android.com/docs/setup/about/licenses",
+  "https://t.me/navotpala",
+  "https://www.facebook.com/profile.php?id=61565088901532&mibextid=ZbWKwL",
+  "https://www.gnu.org/licenses/gpl-3.0.html",
+  "https://www.linkedin.com/company/navotpala-tech/",
+  "https://www.youtube.com/@NavotpalaTech",
+  "https://x.com/NavotpalaTech"
+ ],
+ "not_replicated": [
+  "original JavaScript behaviour",
+  "form submission",
+  "server data"
+ ]
+}
